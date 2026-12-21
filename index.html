@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ali Ulvi Altunelli — Yazar &amp; Yönetmen</title>
+  <meta name="description" content="Ali Ulvi Altunelli — Türk yazar ve yönetmen. Kısa filmleri, fragmanları ve ödülleri. Şimdiki Aklım Olsa, Karanlık, THEMIS, Tekerrür." />
+  <meta property="og:title" content="Ali Ulvi Altunelli — Yazar & Yönetmen" />
+  <meta property="og:description" content="Türk yazar ve yönetmen. Kısa filmleri, fragmanları ve ödülleri." />
+  <meta property="og:type" content="profile" />
+  <meta name="theme-color" content="#0a0a0c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0a0c'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' fill='%23c9a24b' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0a0a0c;
+      --bg-soft: #121216;
+      --bg-card: #16161b;
+      --ink: #f4f2ec;
+      --ink-dim: #bdb9b0;
+      --ink-faint: #94908a;
+      --accent: #c9a24b;
+      --accent-soft: rgba(201, 162, 75, 0.14);
+      --line: rgba(255, 255, 255, 0.08);
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --maxw: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-weight: 300;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(80% 50% at 80% -5%, rgba(201, 162, 75, 0.12), transparent 60%),
+        radial-gradient(60% 40% at 0% 0%, rgba(120, 120, 200, 0.06), transparent 60%);
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    img { max-width: 100%; display: block; }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* ---------- NAV ---------- */
+    header.nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 28px;
+      transition: background .4s ease, backdrop-filter .4s ease, border-color .4s ease;
+      border-bottom: 1px solid transparent;
+    }
+    header.nav.scrolled {
+      background: rgba(10, 10, 12, 0.78);
+      backdrop-filter: blur(14px);
+      border-bottom-color: var(--line);
+    }
+    .brand {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      letter-spacing: 0.02em;
+      font-weight: 600;
+    }
+    .brand span { color: var(--accent); }
+    nav.links {
+      display: flex;
+      gap: 26px;
+      font-size: 0.8125rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 400;
+    }
+    nav.links a {
+      color: var(--ink-dim);
+      transition: color .25s ease;
+      position: relative;
+    }
+    nav.links a:hover { color: var(--ink); }
+    nav.links a::after {
+      content: '';
+      position: absolute;
+      left: 0; bottom: -6px;
+      width: 0; height: 1px;
+      background: var(--accent);
+      transition: width .3s ease;
+    }
+    nav.links a:hover::after { width: 100%; }
+
+    @media (max-width: 720px) {
+      nav.links { display: none; }
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 80px;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, transparent 55%, var(--bg));
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 2; max-width: 860px; }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.75rem;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 26px;
+    }
+    .kicker::before {
+      content: '';
+      width: 42px; height: 1px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    h1.hero-title {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(3rem, 9vw, 7rem);
+      line-height: 0.98;
+      letter-spacing: -0.01em;
+      margin: 0 0 28px;
+    }
+    h1.hero-title em {
+      font-style: italic;
+      color: var(--accent);
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.22rem);
+      color: var(--ink-dim);
+      max-width: 620px;
+      margin: 0 0 40px;
+    }
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-size: 0.8125rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 500;
+      transition: transform .25s ease, background .25s ease, border-color .25s ease, color .25s ease;
+      border: 1px solid var(--line);
+    }
+    .btn svg { width: 17px; height: 17px; }
+    .btn-primary {
+      background: var(--accent);
+      color: #14100a;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { transform: translateY(-2px); }
+    .btn-ghost {
+      color: var(--ink);
+      background: transparent;
+    }
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 34px; left: 28px;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.6875rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+    .scroll-hint .dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: .3; transform: scale(.8); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+
+    /* ---------- SECTION SHELL ---------- */
+    section { position: relative; z-index: 2; padding: 90px 0; }
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+    }
+    .sec-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .sec-label::before {
+      content: '';
+      width: 30px; height: 1px;
+      background: var(--accent);
+    }
+    h2.sec-title {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      line-height: 1.05;
+      margin: 8px 0 0;
+      letter-spacing: -0.01em;
+    }
+
+    /* ---------- ABOUT ---------- */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 330px) minmax(0, 1fr);
+      gap: 60px;
+      align-items: start;
+    }
+    .about-copy p {
+      font-size: 1.08rem;
+      color: var(--ink-dim);
+      margin: 0 0 20px;
+    }
+    .about-copy p strong { color: var(--ink); font-weight: 500; }
+
+    /* ---------- PORTRAIT ---------- */
+    .portrait {
+      margin: 0;
+    }
+    .portrait img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 16px;
+      border: 1px solid rgba(201, 162, 75, 0.28);
+      box-shadow: 0 26px 54px -30px rgba(0, 0, 0, 0.95);
+      background: var(--bg-card);
+    }
+    .portrait figcaption {
+      margin-top: 16px;
+      font-size: 0.6875rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .portrait figcaption::after {
+      content: '';
+      flex: 1; height: 1px;
+      background: var(--line);
+    }
+    .fact-list {
+      list-style: none;
+      margin: 48px 0 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0 44px;
+    }
+    .fact-list li {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.875rem;
+    }
+    .fact-list .k {
+      color: var(--ink-faint);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-size: 0.625rem;
+    }
+    .fact-list .v { color: var(--ink); }
+    @media (max-width: 860px) {
+      .about-grid { grid-template-columns: 1fr; gap: 36px; }
+      .portrait { max-width: 300px; }
+    }
+
+    /* ---------- FILMS / VIDEOS ---------- */
+    .videos-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+    @media (max-width: 760px) {
+      .videos-grid { grid-template-columns: 1fr; }
+    }
+    .video-group + .video-group { margin-top: 62px; }
+    .group-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 26px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+    .group-head h3 {
+      font-family: var(--serif);
+      font-size: 1.75rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+    .group-head .count {
+      font-size: 0.6875rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-left: auto;
+      white-space: nowrap;
+    }
+    .videos-grid.one { grid-template-columns: minmax(0, 1fr); }
+    .videos-grid.one .video-card { max-width: 880px; }
+    .video-card {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+    }
+    .video-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(201, 162, 75, 0.35);
+      box-shadow: 0 24px 50px -28px rgba(0, 0, 0, 0.9);
+    }
+    .video-frame {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .video-frame img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease, opacity .4s ease;
+    }
+    .video-card:hover .video-frame img { transform: scale(1.05); }
+    .video-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,.55), transparent 55%);
+      pointer-events: none;
+    }
+    .play-btn {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 66px; height: 66px;
+      border-radius: 50%;
+      background: rgba(10, 10, 12, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      transition: background .3s ease, transform .3s ease, border-color .3s ease;
+      backdrop-filter: blur(4px);
+    }
+    .play-btn svg { width: 24px; height: 24px; fill: #fff; margin-left: 3px; }
+    .video-frame:hover .play-btn {
+      background: var(--accent);
+      border-color: var(--accent);
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+    .video-frame:hover .play-btn svg { fill: #14100a; }
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%; height: 100%;
+      border: 0;
+      z-index: 3;
+    }
+    .badge {
+      position: absolute;
+      top: 14px; left: 14px;
+      z-index: 2;
+      font-size: 0.625rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(10, 10, 12, 0.72);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      backdrop-filter: blur(6px);
+    }
+    .duration {
+      position: absolute;
+      bottom: 14px; right: 14px;
+      z-index: 2;
+      font-size: 0.6875rem;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(0, 0, 0, 0.72);
+      color: #fff;
+      letter-spacing: 0.04em;
+    }
+    .video-body {
+      padding: 22px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .video-year {
+      font-size: 0.6875rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .video-title {
+      font-family: var(--serif);
+      font-size: 1.7rem;
+      font-weight: 600;
+      line-height: 1.1;
+      margin: 0;
+    }
+    .video-title span { color: var(--ink-faint); font-weight: 400; font-size: 1.1rem; }
+    .video-desc {
+      font-size: 0.94rem;
+      color: var(--ink-dim);
+      margin: 0;
+      flex: 1;
+    }
+    .video-credits {
+      font-size: 0.75rem;
+      color: var(--ink-faint);
+      letter-spacing: 0.02em;
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      margin-top: 4px;
+    }
+    .video-credits b { color: var(--ink-dim); font-weight: 500; }
+
+    /* ---------- AWARD ---------- */
+    .award {
+      background: linear-gradient(135deg, rgba(201,162,75,0.10), rgba(201,162,75,0.02));
+      border: 1px solid rgba(201, 162, 75, 0.28);
+      border-radius: 22px;
+      padding: 56px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 40px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .award::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 220px; height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201,162,75,0.28), transparent 70%);
+    }
+    .award-icon {
+      width: 92px; height: 92px;
+      border-radius: 50%;
+      border: 1px solid rgba(201,162,75,0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .award-icon svg { width: 46px; height: 46px; stroke: var(--accent); fill: none; stroke-width: 1.4; }
+    .award-copy .kicker { margin-bottom: 14px; }
+    .award-copy h3 {
+      font-family: var(--serif);
+      font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+      font-weight: 600;
+      margin: 0 0 12px;
+      line-height: 1.12;
+    }
+    .award-copy p {
+      color: var(--ink-dim);
+      margin: 0;
+      max-width: 640px;
+      font-size: 1rem;
+    }
+    @media (max-width: 720px) {
+      .award { grid-template-columns: 1fr; padding: 36px; gap: 24px; }
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      position: relative;
+      z-index: 2;
+      border-top: 1px solid var(--line);
+      padding: 54px 0 44px;
+    }
+    .foot-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .foot-brand {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+    .foot-brand span { color: var(--accent); }
+    .foot-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.8125rem;
+      letter-spacing: 0.06em;
+    }
+    .foot-links a {
+      color: var(--ink-dim);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: color .25s ease;
+    }
+    .foot-links a:hover { color: var(--accent); }
+    .foot-links svg { width: 16px; height: 16px; }
+    .foot-note {
+      margin-top: 26px;
+      font-size: 0.75rem;
+      color: var(--ink-faint);
+      letter-spacing: 0.04em;
+    }
+
+    /* ---------- REVEAL ---------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .8s cubic-bezier(.22,.61,.36,1), transform .8s cubic-bezier(.22,.61,.36,1);
+    }
+    .reveal.in { opacity: 1; transform: none; }
+
+    /* ---------- ACCESSIBILITY ---------- */
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+    .skip-link {
+      position: absolute;
+      left: 16px; top: -240px;
+      z-index: 100;
+      background: var(--accent);
+      color: #14100a;
+      padding: 12px 20px;
+      border-radius: 0 0 12px 12px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      transition: top .25s ease;
+    }
+    .skip-link:focus { top: 0; }
+
+    header.nav { gap: 18px; }
+    .a11y-bar { display: flex; align-items: center; gap: 8px; }
+    .a11y-btn {
+      font-family: var(--sans);
+      background: transparent;
+      color: var(--ink-dim);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: color .25s ease, border-color .25s ease, background .25s ease;
+    }
+    .a11y-btn:hover { color: var(--ink); border-color: var(--accent); }
+    .a11y-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #14100a;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .a11y-btn.fs { font-weight: 600; }
+    .hc-short { display: none; }
+    @media (max-width: 900px) {
+      .hc-full { display: none; }
+      .hc-short { display: inline; }
+    }
+    @media (max-width: 560px) {
+      .a11y-bar { gap: 6px; }
+      .a11y-btn { padding: 6px 9px; font-size: 0.6875rem; }
+    }
+
+    /* Yazı boyutu ölçeği (rem tabanlı, tüm siteyi ölçekler) */
+    html.fs-sm  { font-size: 87.5%; }
+    html.fs-lg  { font-size: 112.5%; }
+    html.fs-xl  { font-size: 125%; }
+    html.fs-2xl { font-size: 137.5%; }
+
+    /* Yüksek kontrast modu (kullanıcı seçimi) */
+    html.hc {
+      --bg: #000;
+      --bg-soft: #000;
+      --bg-card: #000;
+      --ink: #fff;
+      --ink-dim: #fff;
+      --ink-faint: #ededed;
+      --accent: #ffd24d;
+      --accent-soft: rgba(255, 210, 77, 0.2);
+      --line: rgba(255, 255, 255, 0.62);
+    }
+    html.hc body::before,
+    html.hc .hero::after { display: none; }
+    html.hc .video-card,
+    html.hc .portrait img { box-shadow: none; }
+    html.hc .video-card { border-width: 2px; }
+    html.hc .award {
+      background: #000;
+      border: 2px solid var(--accent);
+    }
+    html.hc nav.links a,
+    html.hc .foot-links a,
+    html.hc .fact-list a { text-decoration: underline; text-underline-offset: 4px; }
+    html.hc .badge,
+    html.hc .duration {
+      background: #000;
+      border: 1px solid #fff;
+      color: #fff;
+    }
+    html.hc .portrait img { border: 2px solid var(--accent); }
+    html.hc .video-frame img { filter: contrast(1.08); }
+
+    /* Sistem tercihi: yüksek kontrast */
+    @media (prefers-contrast: more) {
+      :root:not(.no-hc) {
+        --bg: #000;
+        --bg-soft: #000;
+        --bg-card: #000;
+        --ink: #fff;
+        --ink-dim: #fff;
+        --ink-faint: #ededed;
+        --accent: #ffd24d;
+        --line: rgba(255, 255, 255, 0.62);
+      }
+      :root:not(.no-hc) body::before,
+      :root:not(.no-hc) .hero::after { display: none; }
+    }
+
+    /* Sistem tercihi: hareket azaltma */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#icerik">Ali Ulvi <span>Altunelli</span></a>
+    <div class="a11y-bar" role="group" aria-label="Erişilebilirlik ayarları">
+      <button type="button" class="a11y-btn fs" id="fsDown" aria-label="Yazı boyutunu küçült">A−</button>
+      <button type="button" class="a11y-btn fs" id="fsUp" aria-label="Yazı boyutunu büyült">A+</button>
+      <button type="button" class="a11y-btn" id="hcToggle" aria-pressed="false" aria-label="Yüksek kontrast modu"><span class="hc-full">Yüksek kontrast</span><span class="hc-short" aria-hidden="true">Kontrast</span></button>
+    </div>
+    <nav class="links" aria-label="Ana menü">
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#filmler">Filmler</a>
+      <a href="#odul">Ödül</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <main id="icerik" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="kicker">Yazar &amp; Yönetmen</div>
+        <h1 class="hero-title">Ali Ulvi<br /><em>Altunelli</em></h1>
+        <p class="hero-sub">
+          Türk sinemasının yeni kuşağından; gerçek hayat hikâyelerinden ve insanın karanlık
+          tarafından beslenen kısa filmlerin yazarı ve yönetmeni.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#filmler">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Filmleri İzle
+          </a>
+          <a class="btn btn-ghost" href="https://www.imdb.com/name/nm16450509/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h18v14H3V5zm2 2v10h2V7H5zm4 0v10h2V9.5l1.5 2.5H14V7h-1.5v3.5L11 7.5V7H9zm6 0v10h3.5c1.4 0 2.5-1.1 2.5-2.5v-5C21 8.1 19.9 7 18.5 7H15zm1.5 1.5h1.7c.7 0 1.3.6 1.3 1.3v4.4c0 .7-.6 1.3-1.3 1.3H16.5V8.5z"/></svg>
+            IMDb Profili
+          </a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@aliulvialtunelli6040" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.5-.45-5.18a2.7 2.7 0 0 0-1.9-1.9C18.96 4.46 12 4.46 12 4.46s-6.96 0-8.65.46a2.7 2.7 0 0 0-1.9 1.9C1 8.5 1 12 1 12s0 3.5.45 5.18a2.7 2.7 0 0 0 1.9 1.9c1.69.46 8.65.46 8.65.46s6.96 0 8.65-.46a2.7 2.7 0 0 0 1.9-1.9C23 15.5 23 12 23 12zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+            YouTube
+          </a>
+        </div>
+      </div>
+      <div class="scroll-hint"><span class="dot"></span> Aşağı kaydır</div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="hakkimda" aria-labelledby="hakkimda-t">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <div class="sec-label">Biyografi</div>
+            <h2 class="sec-title" id="hakkimda-t">Hikâye anlatmanın<br />peşinde.</h2>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="reveal">
+            <figure class="portrait">
+              <img src="assets/portrait.jpg" alt="Ali Ulvi Altunelli — karakalem portre" width="960" height="960" loading="lazy" />
+              <figcaption>Ali Ulvi Altunelli · Karakalem</figcaption>
+            </figure>
+          </div>
+          <div class="about-copy reveal">
+            <p>
+              <strong>Ali Ulvi Altunelli</strong>; yazar ve yönetmen olarak Türkiye'de bağımsız kısa
+              filmler üretiyor. Filmlerinde gerçek hayat hikâyelerini, insanın içsel karanlığını ve
+              vicdan hesaplaşmalarını merkeze alıyor.
+            </p>
+            <p>
+              2019'da <strong>Tekerrür</strong> ile kısa film serüvenine başlayan Altunelli, ardından
+              <strong>THEMIS</strong> (2022) ve <strong>Şimdiki Aklım Olsa / In Hindsight</strong> (2023)
+              kısa filmlerini yazıp yönetti. 2024 yapımı <strong>Karanlık / Darkness</strong> ile
+              "karanlık" kavramını iki annenin kesişen hayatı üzerinden anlattı.
+            </p>
+            <p>
+              Ulusal kategoride <strong>En İyi Drama Senaryosu</strong> ödülünün sahibi olan Altunelli,
+              filmlerinde düzenli olarak görüntü yönetmeni <strong>Cemal Berk Aytekin</strong> ve
+              yapımcı <strong>Nurullah Altunelli</strong> ile birlikte çalışıyor.
+            </p>
+          </div>
+        </div>
+
+        <ul class="fact-list reveal">
+          <li><span class="k">Meslek</span><span class="v">Yazar &amp; Yönetmen</span></li>
+          <li><span class="k">İlk Kısa Film</span><span class="v">Tekerrür (2019)</span></li>
+          <li><span class="k">Son Kısa Film</span><span class="v">Karanlık / Darkness (2024)</span></li>
+          <li><span class="k">Ödül</span><span class="v">En İyi Drama Senaryosu</span></li>
+          <li><span class="k">Festival</span><span class="v">Int. Istanbul The Writers Journey</span></li>
+          <li><span class="k">IMDb</span><span class="v"><a href="https://www.imdb.com/name/nm16450509/" target="_blank" rel="noopener" style="color:var(--accent)">nm16450509</a></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FILMS / VIDEOS -->
+    <section id="filmler" aria-labelledby="filmler-t">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <div class="sec-label">Filmografi &amp; Videolar</div>
+            <h2 class="sec-title" id="filmler-t">Kısa filmler ve<br />fragmanlar.</h2>
+          </div>
+        </div>
+
+        <div class="video-group reveal">
+          <div class="group-head"><h3>Kısa Filmler</h3><span class="count">1 Film</span></div>
+          <div class="videos-grid one">
+          <!-- KARANLIK / DARKNESS -->
+          <article class="video-card reveal">
+            <div class="video-frame" data-video="-0iX1KIshqo" role="button" tabindex="0" aria-label="Karanlık / Darkness filmini oynat">
+              <img src="https://i.ytimg.com/vi/eBB8NnnraNg/maxresdefault.jpg" alt="Karanlık / Darkness" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='https://i.ytimg.com/vi/eBB8NnnraNg/hqdefault.jpg'" />
+              <span class="badge">Kısa Film</span>
+              <span class="duration">4:41</span>
+              <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            </div>
+            <div class="video-body">
+              <div class="video-year">2024</div>
+              <h4 class="video-title">Karanlık <span lang="en">/ Darkness</span></h4>
+              <p class="video-desc">"Karanlık ışığın yokluğudur. Yeri gelir bir mekân olur. Bazen çağlar kararır. En nihayetinde insan karanlıktır, karartır." Hayatın kesişim noktasında iki anne, çocuklarını beklerken karanlıkla yüzleşir.</p>
+              <div class="video-credits"><b>Yazan &amp; Yöneten:</b> Ali Ulvi Altunelli · <b>Görüntü Yönetmeni:</b> Cemal Berk Aytekin · <b>Oyuncular:</b> Türkü Çakmak, Sanaz Nazari, Ayça Cengiz, Banu Atik</div>
+            </div>
+          </article>
+
+          </div>
+        </div>
+
+        <div class="video-group reveal">
+          <div class="group-head"><h3>Fragmanlar</h3><span class="count">4 Fragman</span></div>
+          <div class="videos-grid">
+          <!-- ŞİMDİKİ AKLIM OLSA / IN HINDSIGHT -->
+          <article class="video-card reveal">
+            <div class="video-frame" data-video="Bo7PuSl-1ig" role="button" tabindex="0" aria-label="Şimdiki Aklım Olsa fragmanını oynat">
+              <img src="https://i.ytimg.com/vi/Bo7PuSl-1ig/maxresdefault.jpg" alt="Şimdiki Aklım Olsa / In Hindsight" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='https://i.ytimg.com/vi/Bo7PuSl-1ig/hqdefault.jpg'" />
+              <span class="badge">Fragman</span>
+              <span class="duration">0:53</span>
+              <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            </div>
+            <div class="video-body">
+              <div class="video-year">2023</div>
+              <h4 class="video-title">Şimdiki Aklım Olsa <span lang="en">/ In Hindsight</span></h4>
+              <p class="video-desc">"Gerçek hayat hikâyesinden uyarlanmıştır." Geçmişe dönüp bakıldığında insanın kendine sorduğu en zor soru: şimdiki aklımla olsa, ne yapardım?</p>
+              <div class="video-credits"><b>Yöneten:</b> Ali Ulvi Altunelli, Cemal Berk Aytekin · <b>Senaryo:</b> Ali Ulvi Altunelli · <b>Görüntü Yönetmeni:</b> Cemal Berk Aytekin · <b>Oyuncular:</b> Sanaz Nazari, Ali Ulvi Altunelli</div>
+            </div>
+          </article>
+
+          <!-- THEMIS -->
+          <article class="video-card reveal">
+            <div class="video-frame" data-video="lg2_67mn0bg" role="button" tabindex="0" aria-label="THEMIS fragmanını oynat">
+              <img src="https://i.ytimg.com/vi/lg2_67mn0bg/hqdefault.jpg" alt="THEMIS" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='https://i.ytimg.com/vi/lg2_67mn0bg/hqdefault.jpg'" />
+              <span class="badge">Fragman</span>
+              <span class="duration">0:57</span>
+              <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            </div>
+            <div class="video-body">
+              <div class="video-year">2022</div>
+              <h4 class="video-title">THEMIS</h4>
+              <p class="video-desc">Adaletin ve hukukun tanrıçası Themis'ten yola çıkan kısa film; özgün müziği ve atmosferiyle gerilimli bir hesaplaşma sunuyor.</p>
+              <div class="video-credits"><b>Yazan &amp; Yöneten:</b> Ali Ulvi Altunelli · <b>Görüntü Yönetmeni:</b> Cemal Berk Aytekin · <b>Özgün Müzik:</b> Furkan Ercan · <b>Oyuncular:</b> Ayça Cengiz, Onur Aydın, Nurullah Altunelli, Ali Ulvi Altunelli</div>
+            </div>
+          </article>
+
+          <!-- TEKERRÜR -->
+          <article class="video-card reveal">
+            <div class="video-frame" data-video="dgd5h187TmY" role="button" tabindex="0" aria-label="Tekerrür fragmanını oynat">
+              <img src="https://i.ytimg.com/vi/dgd5h187TmY/sddefault.jpg" alt="Tekerrür" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='https://i.ytimg.com/vi/dgd5h187TmY/hqdefault.jpg'" />
+              <span class="badge">Fragman</span>
+              <span class="duration">1:22</span>
+              <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            </div>
+            <div class="video-body">
+              <div class="video-year">2019</div>
+              <h4 class="video-title">Tekerrür</h4>
+              <p class="video-desc">Gerçek hayat hikâyesinden uyarlanan, döngüsel bir suç ve vicdan anlatısı. Altunelli'nin ilk kısa filmi.</p>
+              <div class="video-credits"><b>Yazan &amp; Yöneten:</b> Ali Ulvi Altunelli · <b>Yapımcı:</b> Nurullah Altunelli · <b>Görüntü Yönetmenleri:</b> Sercan Budak, Mehmet Can Batıkan · <b>Oyuncular:</b> Orkun Çiçek, Raziye Ersan, Onur Aydın, Ali Ulvi Altunelli</div>
+            </div>
+          </article>
+
+          <!-- KARANLIK TRAILER -->
+          <article class="video-card reveal">
+            <div class="video-frame" data-video="eBB8NnnraNg" role="button" tabindex="0" aria-label="Karanlık / Darkness fragmanını oynat">
+              <img src="https://i.ytimg.com/vi/eBB8NnnraNg/maxresdefault.jpg" alt="Karanlık / Darkness Trailer" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='https://i.ytimg.com/vi/eBB8NnnraNg/hqdefault.jpg'" />
+              <span class="badge">Fragman</span>
+              <span class="duration">0:48</span>
+              <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            </div>
+            <div class="video-body">
+              <div class="video-year">2025</div>
+              <h4 class="video-title">Karanlık <span lang="en">/ Darkness — Fragman</span></h4>
+              <p class="video-desc">Karanlık / Darkness filminin resmî fragmanı.</p>
+              <div class="video-credits"><b>Yazan &amp; Yöneten:</b> Ali Ulvi Altunelli · <b>Görüntü Yönetmeni:</b> Cemal Berk Aytekin</div>
+            </div>
+          </article>
+
+          </div>
+        </div>
+
+        <div class="video-group reveal">
+          <div class="group-head"><h3>Ödül Töreni</h3><span class="count">1 Video</span></div>
+          <div class="videos-grid one">
+          <!-- AWARD VIDEO -->
+          <article class="video-card reveal">
+            <div class="video-frame" data-video="_M6ZvUwG7pg" role="button" tabindex="0" aria-label="Ödül videosunu oynat">
+              <img src="https://i.ytimg.com/vi/_M6ZvUwG7pg/maxresdefault.jpg" alt="En İyi Drama Senaryosu Ödülü" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='https://i.ytimg.com/vi/_M6ZvUwG7pg/hqdefault.jpg'" />
+              <span class="badge">Ödül</span>
+              <span class="duration">4:13</span>
+              <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            </div>
+            <div class="video-body">
+              <div class="video-year">Ödül Töreni</div>
+              <h4 class="video-title">En İyi Drama Senaryosu</h4>
+              <p class="video-desc">International Istanbul The Writers Journey Film Festival — Ulusal Kategori En İyi Drama Senaryosu ödülü Ali Ulvi Altunelli'ye verildi.</p>
+              <div class="video-credits"><b>Festival:</b> Int. Istanbul The Writers Journey Film Festival · <b>Kategori:</b> En İyi Drama Senaryosu (Ulusal)</div>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AWARD -->
+    <section id="odul" aria-label="Ödüller">
+      <div class="wrap">
+        <div class="award reveal">
+          <div class="award-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12z"/>
+              <path d="M8.5 14.5 7 22l5-3 5 3-1.5-7.5"/>
+            </svg>
+          </div>
+          <div class="award-copy">
+            <div class="kicker">Ödül</div>
+            <h3>En İyi Drama Senaryosu</h3>
+            <p>
+              International Istanbul The Writers Journey Film Festival'de ulusal kategoride
+              <strong>The Best Drama Script</strong> ödülü, yönetmen Ali Ulvi Altunelli'ye layık görüldü.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="iletisim" aria-label="İletişim ve bağlantılar">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">Ali Ulvi <span>Altunelli</span></div>
+        <div class="foot-links">
+          <a href="https://www.imdb.com/name/nm16450509/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h18v14H3V5zm2 2v10h2V7H5zm4 0v10h2V9.5l1.5 2.5H14V7h-1.5v3.5L11 7.5V7H9zm6 0v10h3.5c1.4 0 2.5-1.1 2.5-2.5v-5C21 8.1 19.9 7 18.5 7H15zm1.5 1.5h1.7c.7 0 1.3.6 1.3 1.3v4.4c0 .7-.6 1.3-1.3 1.3H16.5V8.5z"/></svg>
+            IMDb
+          </a>
+          <a href="https://www.youtube.com/@aliulvialtunelli6040" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.5-.45-5.18a2.7 2.7 0 0 0-1.9-1.9C18.96 4.46 12 4.46 12 4.46s-6.96 0-8.65.46a2.7 2.7 0 0 0-1.9 1.9C1 8.5 1 12 1 12s0 3.5.45 5.18a2.7 2.7 0 0 0 1.9 1.9c1.69.46 8.65.46 8.65.46s6.96 0 8.65-.46a2.7 2.7 0 0 0 1.9-1.9C23 15.5 23 12 23 12zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+            YouTube Kanalı
+          </a>
+        </div>
+      </div>
+      <p class="foot-note">© <span id="year"></span> Ali Ulvi Altunelli · Yazar &amp; Yönetmen</p>
+    </div>
+  </footer>
+
+  <div class="sr-only" role="status" aria-live="polite" id="a11yStatus"></div>
+
+  <script>
+    // Nav scroll state
+    const nav = document.getElementById('nav');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+    // Click-to-play YouTube facade
+    function mountVideo(frame) {
+      const id = frame.dataset.video;
+      if (!id || frame.querySelector('iframe')) return;
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1';
+      iframe.title = frame.querySelector('img')?.alt || 'Video';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.allowFullscreen = true;
+      iframe.setAttribute('tabindex', '-1');
+      frame.appendChild(iframe);
+      // Klavye kullanıcıları için odağı oynatıcıya taşı
+      iframe.addEventListener('load', () => {
+        try { iframe.focus({ preventScroll: true }); } catch (_) { iframe.focus(); }
+      });
+    }
+    document.querySelectorAll('.video-frame').forEach((frame) => {
+      frame.addEventListener('click', () => mountVideo(frame));
+      frame.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          mountVideo(frame);
+        }
+      });
+    });
+
+    // ---------- Erişilebilirlik ----------
+    // Dekoratif SVG ikonlarını ekran okuyucudan gizle
+    document.querySelectorAll('svg').forEach((s) => {
+      if (!s.hasAttribute('aria-hidden')) {
+        s.setAttribute('aria-hidden', 'true');
+        s.setAttribute('focusable', 'false');
+      }
+    });
+
+    const root = document.documentElement;
+    const a11yStatus = document.getElementById('a11yStatus');
+
+    // Yazı boyutu ölçeği
+    const FS_LEVELS = ['fs-sm', '', 'fs-lg', 'fs-xl', 'fs-2xl'];
+    const FS_NAMES = ['Küçük', 'Varsayılan', 'Büyük', 'Çok büyük', 'En büyük'];
+    let fsLevel = parseInt(localStorage.getItem('aua-fs'), 10);
+    if (isNaN(fsLevel) || fsLevel < 0 || fsLevel >= FS_LEVELS.length) fsLevel = 1;
+
+    function applyFs(announce) {
+      root.classList.remove('fs-sm', 'fs-lg', 'fs-xl', 'fs-2xl');
+      const cls = FS_LEVELS[fsLevel];
+      if (cls) root.classList.add(cls);
+      localStorage.setItem('aua-fs', String(fsLevel));
+      if (announce && a11yStatus) a11yStatus.textContent = 'Yazı boyutu: ' + FS_NAMES[fsLevel];
+    }
+
+    // Yüksek kontrast (kullanıcı seçimi + sistem tercihi)
+    const hcStored = localStorage.getItem('aua-hc');
+    let hc = hcStored === '1'
+      || (hcStored === null && window.matchMedia('(prefers-contrast: more)').matches);
+
+    function applyHc(announce) {
+      root.classList.toggle('hc', hc);
+      root.classList.toggle('no-hc', !hc);
+      const btn = document.getElementById('hcToggle');
+      if (btn) btn.setAttribute('aria-pressed', hc ? 'true' : 'false');
+      localStorage.setItem('aua-hc', hc ? '1' : '0');
+      if (announce && a11yStatus) {
+        a11yStatus.textContent = hc ? 'Yüksek kontrast açıldı' : 'Yüksek kontrast kapatıldı';
+      }
+    }
+
+    applyFs(false);
+    applyHc(false);
+
+    document.getElementById('fsUp').addEventListener('click', () => {
+      if (fsLevel < FS_LEVELS.length - 1) { fsLevel += 1; applyFs(true); }
+    });
+    document.getElementById('fsDown').addEventListener('click', () => {
+      if (fsLevel > 0) { fsLevel -= 1; applyFs(true); }
+    });
+    document.getElementById('hcToggle').addEventListener('click', () => {
+      hc = !hc;
+      applyHc(true);
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
